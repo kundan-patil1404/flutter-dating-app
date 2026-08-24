@@ -1,17 +1,53 @@
-# date_now
+# Flutter Dating App
 
-A new Flutter project.
+A Flutter dating application developed as part of a UI implementation assignment.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Home Screen
+- RandomUser API integration
+- Profile cards
+- Swipe interactions
+- Like / Nope actions
+- Compliment flow
+- Compliment Ideas
+- Messages
+- Chat Detail
+- Notifications
+- Date Now
+- Bottom Navigation
+- Loading State
+- Error State
+- Pull to Refresh
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Bloc
+- Clean Architecture
+- REST API
+- RandomUser API
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## API
+
+https://randomuser.me/api/?results=20
+
+## Architecture
+
+The project follows a feature-based Clean Architecture structure with reusable widgets and Bloc state management.
+
+## Screens
+
+- Home
+- Messages
+- Chat Detail
+- Notifications
+- Date Now
+- Compliment Ideas
+
+## How to Run
+
+```bash
+flutter pub get
+flutter run
